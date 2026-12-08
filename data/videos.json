@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:58:16.241Z",
+  "updatedAt": "2026-12-08T18:22:05.305Z",
   "channel": {
     "id": "UCfDVuBlNTCCBB9S6nu3jGdQ",
     "handle": "MindsetbyGrace",
@@ -9,17 +9,26 @@
   "stats": {
     "subscribers": 22400,
     "videos": 14,
-    "shorts": 15,
-    "views": 1619910
+    "shorts": 16,
+    "views": 1621958
   },
   "videos": [
+    {
+      "id": "0pEUFDn5t-M",
+      "type": "short",
+      "title": "Tu vis peut-être la vie des autres sans le savoir. #développementpersonnel #motivation",
+      "published": "2026-12-08T18:00:18+00:00",
+      "duration": null,
+      "views": 27,
+      "thumbnail": "https://i.ytimg.com/vi/0pEUFDn5t-M/hqdefault.jpg"
+    },
     {
       "id": "zyAgux_jMMs",
       "type": "short",
       "title": "Pas besoin d'être extraverti pour être charismatique. #charisme #confianceensoi",
-      "published": "2026-12-07T18:00:04+00:00",
-      "duration": null,
-      "views": 1062,
+      "published": "2026-12-07T18:00:04.000Z",
+      "duration": 68,
+      "views": 1582,
       "thumbnail": "https://i.ytimg.com/vi/zyAgux_jMMs/hqdefault.jpg"
     },
     {
@@ -28,7 +37,7 @@
       "title": "Tu visualises mal tes objectifs. #développementpersonnel #visualisation",
       "published": "2026-12-06T18:00:23+00:00",
       "duration": null,
-      "views": 2623,
+      "views": 3156,
       "thumbnail": "https://i.ytimg.com/vi/17U32-KQHRs/oardefault.jpg"
     },
     {
@@ -37,7 +46,7 @@
       "title": "Le piège dans lequel on tombe tous sans s'en rendre compte",
       "published": "2026-11-15T22:09:40+00:00",
       "duration": 927,
-      "views": 7482,
+      "views": 7502,
       "thumbnail": "https://i.ytimg.com/vi/3zdEPMKnN4k/maxresdefault.jpg"
     },
     {
@@ -46,7 +55,7 @@
       "title": "Apprendre l’ANGLAIS a CHANGÉ ma VIE",
       "published": "2026-11-10T21:05:58+00:00",
       "duration": 1108,
-      "views": 32262,
+      "views": 32290,
       "thumbnail": "https://i.ytimg.com/vi/FS2eF-VJ5QI/maxresdefault.jpg"
     },
     {
@@ -55,7 +64,7 @@
       "title": "Comment avoir (Vraiment) de l’impact ?",
       "published": "2026-11-01T19:00:39+00:00",
       "duration": 640,
-      "views": 5530,
+      "views": 5546,
       "thumbnail": "https://i.ytimg.com/vi/VvSxGeJt0A0/maxresdefault.jpg"
     },
     {
@@ -64,7 +73,7 @@
       "title": "Visez la progression et non la perfection",
       "published": "2026-10-24T19:26:52+00:00",
       "duration": 133,
-      "views": 11497,
+      "views": 11594,
       "thumbnail": "https://i.ytimg.com/vi/Ak37YSztIDk/oardefault.jpg"
     },
     {
@@ -73,7 +82,7 @@
       "title": "Il te faut 1 ou 2 proches comme ça dans ton entourage. #développementpersonnel",
       "published": "2026-10-23T17:53:41+00:00",
       "duration": 135,
-      "views": 5820,
+      "views": 5860,
       "thumbnail": "https://i.ytimg.com/vi/JmdpLNqtOWo/oardefault.jpg"
     },
     {
@@ -82,7 +91,7 @@
       "title": "La réussite est d’abord intérieure. #selfimprovement #successmindset",
       "published": "2026-10-10T08:30:15+00:00",
       "duration": 89,
-      "views": 10305,
+      "views": 10353,
       "thumbnail": "https://i.ytimg.com/vi/IdSu7qV-N2M/oardefault.jpg"
     },
     {
@@ -91,7 +100,7 @@
       "title": "Comment attirer la chance ? #développementpersonnel #motivation",
       "published": "2026-10-05T15:44:57+00:00",
       "duration": 84,
-      "views": 18321,
+      "views": 18372,
       "thumbnail": "https://i.ytimg.com/vi/LOFnZBw7SC0/oardefault.jpg"
     },
     {
@@ -100,16 +109,16 @@
       "title": "COMMENT SE FAIRE RESPECTER ? (7 CLÉS POUR INSPIRER LE RESPECT)",
       "published": "2026-10-04T21:07:32+00:00",
       "duration": 1011,
-      "views": 40208,
+      "views": 40282,
       "thumbnail": "https://i.ytimg.com/vi/QNBZwRZL2Bk/maxresdefault.jpg"
     },
     {
       "id": "p7pQ0wscPoY",
       "type": "short",
       "title": "Ce proverbe chinois va changer ta vie. Médite-le. #développementpersonnel",
-      "published": "2026-09-30T08:09:16.000Z",
+      "published": "2026-09-30T08:09:16+00:00",
       "duration": 159,
-      "views": 65226,
+      "views": 65356,
       "thumbnail": "https://i.ytimg.com/vi/p7pQ0wscPoY/oardefault.jpg"
     },
     {
@@ -118,7 +127,7 @@
       "title": "TON HYGIÈNE PEUT TE FERMER OU T’OUVRIR DES PORTES (LES BASES DE L’HYGIÈNE)",
       "published": "2026-09-27T19:53:11+00:00",
       "duration": 684,
-      "views": 16414,
+      "views": 16423,
       "thumbnail": "https://i.ytimg.com/vi/PKJ5QymAz7s/maxresdefault.jpg"
     },
     {
@@ -127,7 +136,7 @@
       "title": "COMMENT AVOIR UNE AURA MAGNÉTIQUE ? (5 CLÉS POUR ATTIRER SANS FORCER)",
       "published": "2026-09-20T19:16:19+00:00",
       "duration": 779,
-      "views": 180275,
+      "views": 180787,
       "thumbnail": "https://i.ytimg.com/vi/-VQEIpPcXcM/maxresdefault.jpg"
     },
     {
@@ -136,7 +145,7 @@
       "title": "Un problème est Une solution. #motivation #développementpersonnel",
       "published": "2026-09-15T16:25:03+00:00",
       "duration": 80,
-      "views": 38904,
+      "views": 38943,
       "thumbnail": "https://i.ytimg.com/vi/Wh_ztS-9l6A/oardefault.jpg"
     },
     {
@@ -145,7 +154,7 @@
       "title": "PRATIQUER (RÉELLEMENT) LE DÉVELOPPEMENT PERSONNEL EN 5 ÉTAPES",
       "published": "2026-09-13T18:20:12+00:00",
       "duration": 862,
-      "views": 15096,
+      "views": 15000,
       "thumbnail": "https://i.ytimg.com/vi/5TgldxaPx7Y/maxresdefault.jpg"
     },
     {
