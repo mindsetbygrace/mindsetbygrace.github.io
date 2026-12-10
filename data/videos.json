@@ -1,34 +1,43 @@
 {
-  "updatedAt": "2026-12-09T11:18:17.293Z",
+  "updatedAt": "2026-12-10T02:59:07.402Z",
   "channel": {
     "id": "UCfDVuBlNTCCBB9S6nu3jGdQ",
     "handle": "MindsetbyGrace",
     "url": "https://www.youtube.com/@MindsetbyGrace",
-    "subscribers": 22400
+    "subscribers": 22500
   },
   "stats": {
-    "subscribers": 22400,
+    "subscribers": 22500,
     "videos": 14,
-    "shorts": 16,
-    "views": 1628798
+    "shorts": 17,
+    "views": 1637568
   },
   "videos": [
+    {
+      "id": "tZJi0U37GAE",
+      "type": "short",
+      "title": "Ceux qui forcent et ceux qui attirent sans forcer. #charisme #mindset",
+      "published": "2026-12-09T18:00:30+00:00",
+      "duration": null,
+      "views": 1162,
+      "thumbnail": "https://i.ytimg.com/vi/tZJi0U37GAE/oardefault.jpg"
+    },
     {
       "id": "0pEUFDn5t-M",
       "type": "short",
       "title": "Tu vis peut-être la vie des autres sans le savoir. #développementpersonnel #motivation",
       "published": "2026-12-08T18:00:18.000Z",
       "duration": 55,
-      "views": 1446,
+      "views": 1844,
       "thumbnail": "https://i.ytimg.com/vi/0pEUFDn5t-M/hqdefault.jpg"
     },
     {
       "id": "zyAgux_jMMs",
       "type": "short",
       "title": "Pas besoin d'être extraverti pour être charismatique. #charisme #confianceensoi",
-      "published": "2026-12-07T18:00:04.000Z",
+      "published": "2026-12-07T18:00:04+00:00",
       "duration": 68,
-      "views": 1824,
+      "views": 1953,
       "thumbnail": "https://i.ytimg.com/vi/zyAgux_jMMs/hqdefault.jpg"
     },
     {
@@ -37,7 +46,7 @@
       "title": "Tu visualises mal tes objectifs. #développementpersonnel #visualisation",
       "published": "2026-12-06T18:00:23+00:00",
       "duration": null,
-      "views": 3480,
+      "views": 3768,
       "thumbnail": "https://i.ytimg.com/vi/17U32-KQHRs/oardefault.jpg"
     },
     {
@@ -46,7 +55,7 @@
       "title": "Le piège dans lequel on tombe tous sans s'en rendre compte",
       "published": "2026-11-15T22:09:40+00:00",
       "duration": 927,
-      "views": 7527,
+      "views": 7565,
       "thumbnail": "https://i.ytimg.com/vi/3zdEPMKnN4k/maxresdefault.jpg"
     },
     {
@@ -55,7 +64,7 @@
       "title": "Apprendre l’ANGLAIS a CHANGÉ ma VIE",
       "published": "2026-11-10T21:05:58+00:00",
       "duration": 1108,
-      "views": 32347,
+      "views": 32392,
       "thumbnail": "https://i.ytimg.com/vi/FS2eF-VJ5QI/maxresdefault.jpg"
     },
     {
@@ -64,7 +73,7 @@
       "title": "Comment avoir (Vraiment) de l’impact ?",
       "published": "2026-11-01T19:00:39+00:00",
       "duration": 640,
-      "views": 5555,
+      "views": 5574,
       "thumbnail": "https://i.ytimg.com/vi/VvSxGeJt0A0/maxresdefault.jpg"
     },
     {
@@ -73,7 +82,7 @@
       "title": "Visez la progression et non la perfection",
       "published": "2026-10-24T19:26:52+00:00",
       "duration": 133,
-      "views": 11679,
+      "views": 11832,
       "thumbnail": "https://i.ytimg.com/vi/Ak37YSztIDk/oardefault.jpg"
     },
     {
@@ -82,7 +91,7 @@
       "title": "Il te faut 1 ou 2 proches comme ça dans ton entourage. #développementpersonnel",
       "published": "2026-10-23T17:53:41.000Z",
       "duration": 135,
-      "views": 5894,
+      "views": 5923,
       "thumbnail": "https://i.ytimg.com/vi/JmdpLNqtOWo/oardefault.jpg"
     },
     {
@@ -91,7 +100,7 @@
       "title": "La réussite est d’abord intérieure. #selfimprovement #successmindset",
       "published": "2026-10-10T08:30:15+00:00",
       "duration": 89,
-      "views": 10400,
+      "views": 10439,
       "thumbnail": "https://i.ytimg.com/vi/IdSu7qV-N2M/oardefault.jpg"
     },
     {
@@ -100,7 +109,7 @@
       "title": "Comment attirer la chance ? #développementpersonnel #motivation",
       "published": "2026-10-05T15:44:57.000Z",
       "duration": 84,
-      "views": 18446,
+      "views": 18545,
       "thumbnail": "https://i.ytimg.com/vi/LOFnZBw7SC0/oardefault.jpg"
     },
     {
@@ -109,16 +118,16 @@
       "title": "COMMENT SE FAIRE RESPECTER ? (7 CLÉS POUR INSPIRER LE RESPECT)",
       "published": "2026-10-04T21:07:32+00:00",
       "duration": 1011,
-      "views": 40354,
+      "views": 40424,
       "thumbnail": "https://i.ytimg.com/vi/QNBZwRZL2Bk/maxresdefault.jpg"
     },
     {
       "id": "p7pQ0wscPoY",
       "type": "short",
       "title": "Ce proverbe chinois va changer ta vie. Médite-le. #développementpersonnel",
-      "published": "2026-09-30T08:09:16.000Z",
+      "published": "2026-09-30T08:09:16+00:00",
       "duration": 159,
-      "views": 65491,
+      "views": 65691,
       "thumbnail": "https://i.ytimg.com/vi/p7pQ0wscPoY/oardefault.jpg"
     },
     {
@@ -127,7 +136,7 @@
       "title": "TON HYGIÈNE PEUT TE FERMER OU T’OUVRIR DES PORTES (LES BASES DE L’HYGIÈNE)",
       "published": "2026-09-27T19:53:11+00:00",
       "duration": 684,
-      "views": 16436,
+      "views": 16451,
       "thumbnail": "https://i.ytimg.com/vi/PKJ5QymAz7s/maxresdefault.jpg"
     },
     {
@@ -136,7 +145,7 @@
       "title": "COMMENT AVOIR UNE AURA MAGNÉTIQUE ? (5 CLÉS POUR ATTIRER SANS FORCER)",
       "published": "2026-09-20T19:16:19+00:00",
       "duration": 779,
-      "views": 181324,
+      "views": 182014,
       "thumbnail": "https://i.ytimg.com/vi/-VQEIpPcXcM/maxresdefault.jpg"
     },
     {
@@ -145,7 +154,7 @@
       "title": "Un problème est Une solution. #motivation #développementpersonnel",
       "published": "2026-09-15T16:25:03.000Z",
       "duration": 80,
-      "views": 38996,
+      "views": 39045,
       "thumbnail": "https://i.ytimg.com/vi/Wh_ztS-9l6A/oardefault.jpg"
     },
     {
@@ -172,7 +181,7 @@
       "title": "Tout effort que l’on fournit finit toujours par payer.",
       "published": "2026-09-04T19:00:07.000Z",
       "duration": 128,
-      "views": 31657,
+      "views": 31720,
       "thumbnail": "https://i.ytimg.com/vi/KXltPAHAa7A/oardefault.jpg"
     },
     {
@@ -181,7 +190,7 @@
       "title": "Ayez des standards élevés ! #développementpersonnel #motivation",
       "published": "2026-09-02T19:38:02.000Z",
       "duration": 113,
-      "views": 46000,
+      "views": 46938,
       "thumbnail": "https://i.ytimg.com/vi/_KMRqZf81JI/oardefault.jpg"
     },
     {
@@ -190,7 +199,7 @@
       "title": "Comment retrouver confiance en soi ?  #confianceensoi #développementpersonnel #motivation",
       "published": "2026-08-31T11:11:02.000Z",
       "duration": 142,
-      "views": 9600,
+      "views": 9658,
       "thumbnail": "https://i.ytimg.com/vi/_sQryEs6Lwk/oardefault.jpg"
     },
     {
@@ -235,7 +244,7 @@
       "title": "L’apparence compte !",
       "published": "2026-08-12T09:58:58.000Z",
       "duration": 79,
-      "views": 368240,
+      "views": 372170,
       "thumbnail": "https://i.ytimg.com/vi/OzR5izn_3ks/oardefault.jpg"
     },
     {
@@ -271,7 +280,7 @@
       "title": "« La timidité n’existe pas. » Une phrase qui provoque et dérange exprès. #confianceensoi",
       "published": "2026-07-28T16:08:53.000Z",
       "duration": 50,
-      "views": 16000,
+      "views": 16358,
       "thumbnail": "https://i.ytimg.com/vi/rbwwoxAT9sM/oardefault.jpg"
     },
     {
