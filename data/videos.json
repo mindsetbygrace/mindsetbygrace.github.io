@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:01:57.635Z",
+  "updatedAt": "2026-12-19T17:01:57.177Z",
   "channel": {
     "id": "UCfDVuBlNTCCBB9S6nu3jGdQ",
     "handle": "MindsetbyGrace",
@@ -10,16 +10,16 @@
     "subscribers": 22800,
     "videos": 14,
     "shorts": 22,
-    "views": 1699483
+    "views": 1699634
   },
   "videos": [
     {
       "id": "JbkhPtOVJrE",
       "type": "short",
       "title": "Tu ne peux pas changer ta vie si tu ne sais pas d'où tu pars. #développementpersonnel",
-      "published": "2026-12-16T18:00:13.000Z",
+      "published": "2026-12-16T18:00:13+00:00",
       "duration": 74,
-      "views": 1677,
+      "views": 1684,
       "thumbnail": "https://i.ytimg.com/vi/JbkhPtOVJrE/oardefault.jpg"
     },
     {
@@ -28,7 +28,7 @@
       "title": "Apprendre une langue change ce que tu trouves normal. #mindset #développementpersonnel",
       "published": "2026-12-15T18:00:12+00:00",
       "duration": 94,
-      "views": 2316,
+      "views": 2329,
       "thumbnail": "https://i.ytimg.com/vi/OODJNBQsW48/oardefault.jpg"
     },
     {
@@ -37,7 +37,7 @@
       "title": "Ce sont les actions qui créent l'impact, pas la visibilité. #développementpersonnel #motivation",
       "published": "2026-12-14T18:00:39+00:00",
       "duration": 51,
-      "views": 1470,
+      "views": 1476,
       "thumbnail": "https://i.ytimg.com/vi/oSUaNku-_bo/oardefault.jpg"
     },
     {
@@ -46,7 +46,7 @@
       "title": "La boule au ventre avant une décision, ce n'est pas rien. #développementpersonnel #mindset",
       "published": "2026-12-13T18:00:00+00:00",
       "duration": 70,
-      "views": 2708,
+      "views": 2717,
       "thumbnail": "https://i.ytimg.com/vi/y_2gaS74PJA/oardefault.jpg"
     },
     {
@@ -55,16 +55,16 @@
       "title": "Écris 5 choses que tu n'accepteras plus jamais. #confianceensoi #développementpersonnel",
       "published": "2026-12-10T18:00:26+00:00",
       "duration": 72,
-      "views": 2605,
+      "views": 2608,
       "thumbnail": "https://i.ytimg.com/vi/27kWxZubnCI/hqdefault.jpg"
     },
     {
       "id": "tZJi0U37GAE",
       "type": "short",
       "title": "Ceux qui forcent et ceux qui attirent sans forcer. #charisme #mindset",
-      "published": "2026-12-09T18:00:30+00:00",
-      "duration": null,
-      "views": 3830,
+      "published": "2026-12-09T18:00:30.000Z",
+      "duration": 55,
+      "views": 3860,
       "thumbnail": "https://i.ytimg.com/vi/tZJi0U37GAE/oardefault.jpg"
     },
     {
@@ -82,7 +82,7 @@
       "title": "Pas besoin d'être extraverti pour être charismatique. #charisme #confianceensoi",
       "published": "2026-12-07T18:00:04+00:00",
       "duration": 68,
-      "views": 2844,
+      "views": 2850,
       "thumbnail": "https://i.ytimg.com/vi/zyAgux_jMMs/hqdefault.jpg"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Tu visualises mal tes objectifs. #développementpersonnel #visualisation",
       "published": "2026-12-06T18:00:23+00:00",
       "duration": null,
-      "views": 5464,
+      "views": 5481,
       "thumbnail": "https://i.ytimg.com/vi/17U32-KQHRs/oardefault.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "title": "Le piège dans lequel on tombe tous sans s'en rendre compte",
       "published": "2026-11-15T22:09:40+00:00",
       "duration": 927,
-      "views": 7842,
+      "views": 7852,
       "thumbnail": "https://i.ytimg.com/vi/3zdEPMKnN4k/maxresdefault.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "title": "Apprendre l’ANGLAIS a CHANGÉ ma VIE",
       "published": "2026-11-10T21:05:58+00:00",
       "duration": 1108,
-      "views": 32892,
+      "views": 32905,
       "thumbnail": "https://i.ytimg.com/vi/FS2eF-VJ5QI/maxresdefault.jpg"
     },
     {
@@ -118,7 +118,7 @@
       "title": "Comment avoir (Vraiment) de l’impact ?",
       "published": "2026-11-01T19:00:39+00:00",
       "duration": 640,
-      "views": 5751,
+      "views": 5755,
       "thumbnail": "https://i.ytimg.com/vi/VvSxGeJt0A0/maxresdefault.jpg"
     },
     {
@@ -127,7 +127,7 @@
       "title": "Visez la progression et non la perfection",
       "published": "2026-10-24T19:26:52+00:00",
       "duration": 133,
-      "views": 12605,
+      "views": 12615,
       "thumbnail": "https://i.ytimg.com/vi/Ak37YSztIDk/oardefault.jpg"
     },
     {
@@ -136,16 +136,16 @@
       "title": "Il te faut 1 ou 2 proches comme ça dans ton entourage. #développementpersonnel",
       "published": "2026-10-23T17:53:41+00:00",
       "duration": 135,
-      "views": 6164,
+      "views": 6166,
       "thumbnail": "https://i.ytimg.com/vi/JmdpLNqtOWo/oardefault.jpg"
     },
     {
       "id": "IdSu7qV-N2M",
       "type": "short",
       "title": "La réussite est d’abord intérieure. #selfimprovement #successmindset",
-      "published": "2026-10-10T08:30:15.000Z",
+      "published": "2026-10-10T08:30:15+00:00",
       "duration": 89,
-      "views": 10755,
+      "views": 10776,
       "thumbnail": "https://i.ytimg.com/vi/IdSu7qV-N2M/oardefault.jpg"
     },
     {
