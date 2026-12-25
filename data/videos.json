@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:52:40.078Z",
+  "updatedAt": "2026-12-25T05:57:48.044Z",
   "channel": {
     "id": "UCfDVuBlNTCCBB9S6nu3jGdQ",
     "handle": "MindsetbyGrace",
@@ -10,16 +10,16 @@
     "subscribers": 22800,
     "videos": 14,
     "shorts": 22,
-    "views": 1726783
+    "views": 1728470
   },
   "videos": [
     {
       "id": "JbkhPtOVJrE",
       "type": "short",
       "title": "Tu ne peux pas changer ta vie si tu ne sais pas d'où tu pars. #développementpersonnel",
-      "published": "2026-12-16T18:00:13+00:00",
+      "published": "2026-12-16T18:00:13.000Z",
       "duration": 74,
-      "views": 3055,
+      "views": 3086,
       "thumbnail": "https://i.ytimg.com/vi/JbkhPtOVJrE/oardefault.jpg"
     },
     {
@@ -80,9 +80,9 @@
       "id": "zyAgux_jMMs",
       "type": "short",
       "title": "Pas besoin d'être extraverti pour être charismatique. #charisme #confianceensoi",
-      "published": "2026-12-07T18:00:04+00:00",
+      "published": "2026-12-07T18:00:04.000Z",
       "duration": 68,
-      "views": 2994,
+      "views": 3002,
       "thumbnail": "https://i.ytimg.com/vi/zyAgux_jMMs/hqdefault.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "title": "Le piège dans lequel on tombe tous sans s'en rendre compte",
       "published": "2026-11-15T22:09:40+00:00",
       "duration": 927,
-      "views": 8009,
+      "views": 8000,
       "thumbnail": "https://i.ytimg.com/vi/3zdEPMKnN4k/maxresdefault.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "title": "Apprendre l’ANGLAIS a CHANGÉ ma VIE",
       "published": "2026-11-10T21:05:58+00:00",
       "duration": 1108,
-      "views": 33269,
+      "views": 33000,
       "thumbnail": "https://i.ytimg.com/vi/FS2eF-VJ5QI/maxresdefault.jpg"
     },
     {
@@ -118,7 +118,7 @@
       "title": "Comment avoir (Vraiment) de l’impact ?",
       "published": "2026-11-01T19:00:39+00:00",
       "duration": 640,
-      "views": 5874,
+      "views": 5800,
       "thumbnail": "https://i.ytimg.com/vi/VvSxGeJt0A0/maxresdefault.jpg"
     },
     {
@@ -163,7 +163,7 @@
       "title": "COMMENT SE FAIRE RESPECTER ? (7 CLÉS POUR INSPIRER LE RESPECT)",
       "published": "2026-10-04T21:07:32+00:00",
       "duration": 1011,
-      "views": 41000,
+      "views": 42000,
       "thumbnail": "https://i.ytimg.com/vi/QNBZwRZL2Bk/maxresdefault.jpg"
     },
     {
@@ -190,7 +190,7 @@
       "title": "COMMENT AVOIR UNE AURA MAGNÉTIQUE ? (5 CLÉS POUR ATTIRER SANS FORCER)",
       "published": "2026-09-20T19:16:19+00:00",
       "duration": 779,
-      "views": 201000,
+      "views": 202000,
       "thumbnail": "https://i.ytimg.com/vi/-VQEIpPcXcM/maxresdefault.jpg"
     },
     {
