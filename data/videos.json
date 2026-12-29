@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:04:36.084Z",
+  "updatedAt": "2026-12-29T19:56:26.935Z",
   "channel": {
     "id": "UCfDVuBlNTCCBB9S6nu3jGdQ",
     "handle": "MindsetbyGrace",
@@ -10,7 +10,7 @@
     "subscribers": 22800,
     "videos": 14,
     "shorts": 22,
-    "views": 1753587
+    "views": 1757477
   },
   "videos": [
     {
@@ -19,16 +19,16 @@
       "title": "Tu ne peux pas changer ta vie si tu ne sais pas d'où tu pars. #développementpersonnel",
       "published": "2026-12-16T18:00:13+00:00",
       "duration": 74,
-      "views": 3338,
+      "views": 3382,
       "thumbnail": "https://i.ytimg.com/vi/JbkhPtOVJrE/oardefault.jpg"
     },
     {
       "id": "OODJNBQsW48",
       "type": "short",
       "title": "Apprendre une langue change ce que tu trouves normal. #mindset #développementpersonnel",
-      "published": "2026-12-15T18:00:12+00:00",
+      "published": "2026-12-15T18:00:12.000Z",
       "duration": 94,
-      "views": 9258,
+      "views": 9753,
       "thumbnail": "https://i.ytimg.com/vi/OODJNBQsW48/oardefault.jpg"
     },
     {
@@ -37,7 +37,7 @@
       "title": "Ce sont les actions qui créent l'impact, pas la visibilité. #développementpersonnel #motivation",
       "published": "2026-12-14T18:00:39+00:00",
       "duration": 51,
-      "views": 1783,
+      "views": 1803,
       "thumbnail": "https://i.ytimg.com/vi/oSUaNku-_bo/oardefault.jpg"
     },
     {
@@ -46,7 +46,7 @@
       "title": "La boule au ventre avant une décision, ce n'est pas rien. #développementpersonnel #mindset",
       "published": "2026-12-13T18:00:00+00:00",
       "duration": 70,
-      "views": 3051,
+      "views": 3098,
       "thumbnail": "https://i.ytimg.com/vi/y_2gaS74PJA/oardefault.jpg"
     },
     {
@@ -55,25 +55,25 @@
       "title": "Écris 5 choses que tu n'accepteras plus jamais. #confianceensoi #développementpersonnel",
       "published": "2026-12-10T18:00:26+00:00",
       "duration": 72,
-      "views": 2831,
+      "views": 2852,
       "thumbnail": "https://i.ytimg.com/vi/27kWxZubnCI/hqdefault.jpg"
     },
     {
       "id": "tZJi0U37GAE",
       "type": "short",
       "title": "Ceux qui forcent et ceux qui attirent sans forcer. #charisme #mindset",
-      "published": "2026-12-09T18:00:30+00:00",
+      "published": "2026-12-09T18:00:30.000Z",
       "duration": 55,
-      "views": 4546,
+      "views": 4593,
       "thumbnail": "https://i.ytimg.com/vi/tZJi0U37GAE/oardefault.jpg"
     },
     {
       "id": "0pEUFDn5t-M",
       "type": "short",
       "title": "Tu vis peut-être la vie des autres sans le savoir. #développementpersonnel #motivation",
-      "published": "2026-12-08T18:00:18+00:00",
+      "published": "2026-12-08T18:00:18.000Z",
       "duration": 55,
-      "views": 2910,
+      "views": 2919,
       "thumbnail": "https://i.ytimg.com/vi/0pEUFDn5t-M/hqdefault.jpg"
     },
     {
@@ -82,7 +82,7 @@
       "title": "Pas besoin d'être extraverti pour être charismatique. #charisme #confianceensoi",
       "published": "2026-12-07T18:00:04+00:00",
       "duration": 68,
-      "views": 3165,
+      "views": 3201,
       "thumbnail": "https://i.ytimg.com/vi/zyAgux_jMMs/hqdefault.jpg"
     },
     {
@@ -91,7 +91,7 @@
       "title": "Tu visualises mal tes objectifs. #développementpersonnel #visualisation",
       "published": "2026-12-06T18:00:23+00:00",
       "duration": 87,
-      "views": 6065,
+      "views": 6122,
       "thumbnail": "https://i.ytimg.com/vi/17U32-KQHRs/oardefault.jpg"
     },
     {
@@ -100,7 +100,7 @@
       "title": "Le piège dans lequel on tombe tous sans s'en rendre compte",
       "published": "2026-11-15T22:09:40+00:00",
       "duration": 927,
-      "views": 8100,
+      "views": 8133,
       "thumbnail": "https://i.ytimg.com/vi/3zdEPMKnN4k/maxresdefault.jpg"
     },
     {
@@ -109,7 +109,7 @@
       "title": "Apprendre l’ANGLAIS a CHANGÉ ma VIE",
       "published": "2026-11-10T21:05:58+00:00",
       "duration": 1108,
-      "views": 33000,
+      "views": 33523,
       "thumbnail": "https://i.ytimg.com/vi/FS2eF-VJ5QI/maxresdefault.jpg"
     },
     {
@@ -118,7 +118,7 @@
       "title": "Comment avoir (Vraiment) de l’impact ?",
       "published": "2026-11-01T19:00:39+00:00",
       "duration": 640,
-      "views": 5900,
+      "views": 5950,
       "thumbnail": "https://i.ytimg.com/vi/VvSxGeJt0A0/maxresdefault.jpg"
     },
     {
@@ -127,7 +127,7 @@
       "title": "Visez la progression et non la perfection",
       "published": "2026-10-24T19:26:52+00:00",
       "duration": 133,
-      "views": 13119,
+      "views": 13164,
       "thumbnail": "https://i.ytimg.com/vi/Ak37YSztIDk/oardefault.jpg"
     },
     {
@@ -136,16 +136,16 @@
       "title": "Il te faut 1 ou 2 proches comme ça dans ton entourage. #développementpersonnel",
       "published": "2026-10-23T17:53:41+00:00",
       "duration": 135,
-      "views": 6213,
+      "views": 6215,
       "thumbnail": "https://i.ytimg.com/vi/JmdpLNqtOWo/oardefault.jpg"
     },
     {
       "id": "IdSu7qV-N2M",
       "type": "short",
       "title": "La réussite est d’abord intérieure. #selfimprovement #successmindset",
-      "published": "2026-10-10T08:30:15+00:00",
+      "published": "2026-10-10T08:30:15.000Z",
       "duration": 89,
-      "views": 11066,
+      "views": 11084,
       "thumbnail": "https://i.ytimg.com/vi/IdSu7qV-N2M/oardefault.jpg"
     },
     {
@@ -190,7 +190,7 @@
       "title": "COMMENT AVOIR UNE AURA MAGNÉTIQUE ? (5 CLÉS POUR ATTIRER SANS FORCER)",
       "published": "2026-09-20T19:16:19+00:00",
       "duration": 779,
-      "views": 212000,
+      "views": 214000,
       "thumbnail": "https://i.ytimg.com/vi/-VQEIpPcXcM/maxresdefault.jpg"
     },
     {
@@ -235,7 +235,7 @@
       "title": "Ayez des standards élevés ! #développementpersonnel #motivation",
       "published": "2026-09-02T19:38:02.000Z",
       "duration": 113,
-      "views": 51271,
+      "views": 51714,
       "thumbnail": "https://i.ytimg.com/vi/_KMRqZf81JI/oardefault.jpg"
     },
     {
